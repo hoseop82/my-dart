@@ -1,0 +1,45 @@
+{
+ "code": "298000",
+ "quarter": "2026Q3",
+ "rcept": "20261113001419",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-31T22:42:05",
+ "since": "2026-10-30",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "자동차·로봇 부품용 폴리케톤이 더 팔려 흑자가 커졌어요.",
+   "url": "https://sateconomy.co.kr/news/view/1065616442401691",
+   "media": "토요경제",
+   "date": "2026-10-30"
+  },
+  {
+   "direction": "down",
+   "text": "물류비가 올라 제품을 만드는 원가 부담이 커졌어요.",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/30/2026103000313.html",
+   "media": "뉴데일리",
+   "date": "2026-10-30"
+  },
+  {
+   "direction": "down",
+   "text": "제품 판매가격이 내려 원료값과의 차이가 좁아졌어요.",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/30/2026103000313.html",
+   "media": "뉴데일리",
+   "date": "2026-10-30"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "고부가 PP 판매를 늘려 수익성이 나아지는지 보세요.",
+  "url": "https://sateconomy.co.kr/news/view/1065616442401691",
+  "media": "토요경제",
+  "date": "2026-10-30"
+ },
+ "dropped": [
+  {
+   "text": "원료인 프로필렌값은 올랐는데 제품값 반영은 늦었어요.",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082886",
+   "why": "원문과 겹치는 낱말이 적음"
+  }
+ ]
+}
