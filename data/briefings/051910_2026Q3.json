@@ -1,0 +1,46 @@
+{
+ "code": "051910",
+ "quarter": "2026Q3",
+ "rcept": "20261116000765",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:04:25",
+ "since": "2026-11-05",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "배터리 자회사는 유럽 가동률과 ESS 생산이 나아졌어요",
+   "url": "https://news.mtn.co.kr/article/2026110515514980316",
+   "media": "MTN",
+   "date": "2026-11-05"
+  },
+  {
+   "direction": "down",
+   "text": "석유화학은 원료 값 시차 탓에 남는 몫이 줄었어요",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=64957",
+   "media": "디일렉",
+   "date": "2026-11-05"
+  },
+  {
+   "direction": "down",
+   "text": "석유화학 쪽 운반비가 크게 올랐어요",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=64957",
+   "media": "디일렉",
+   "date": "2026-11-05"
+  },
+  {
+   "direction": "down",
+   "text": "달러 빚 이자와 원화 강세로 인한 손실이 컸어요",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=314756",
+   "media": "스트레이트뉴스",
+   "date": "2026-11-05"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "여수 공장 정기 보수로 부담이 더 커지는지 보세요",
+  "url": "https://www.thelec.kr/news/articleView.html?idxno=64957",
+  "media": "디일렉",
+  "date": "2026-11-05"
+ },
+ "dropped": []
+}

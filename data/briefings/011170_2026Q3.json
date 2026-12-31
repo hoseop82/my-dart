@@ -1,0 +1,46 @@
+{
+ "code": "011170",
+ "quarter": "2026Q3",
+ "rcept": "20261113001597",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:03:45",
+ "since": "2026-11-06",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "전기차 등 고객 판매량이 늘어 배터리 소재 수익성은 조금 나아졌어요.",
+   "url": "https://www.dailian.co.kr/news/view/1711872/",
+   "media": "데일리안",
+   "date": "2026-11-06"
+  },
+  {
+   "direction": "down",
+   "text": "제품과 원료의 가격 차이가 나빠진 게 가장 컸어요.",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/11/06/0050",
+   "media": "비즈니스워치",
+   "date": "2026-11-06"
+  },
+  {
+   "direction": "down",
+   "text": "해상운임이 올라 원가 부담이 커졌어요.",
+   "url": "https://www.dailian.co.kr/news/view/1711872/",
+   "media": "데일리안",
+   "date": "2026-11-06"
+  },
+  {
+   "direction": "down",
+   "text": "환율이 내려가면서 수익성에 부담이 됐어요.",
+   "url": "https://www.dailian.co.kr/news/view/1711872/",
+   "media": "데일리안",
+   "date": "2026-11-06"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "샤힌 프로젝트 가동으로 공급 부담이 커지는지 보세요.",
+  "url": "https://news.bizwatch.co.kr/article/industry/2026/11/06/0050",
+  "media": "비즈니스워치",
+  "date": "2026-11-06"
+ },
+ "dropped": []
+}

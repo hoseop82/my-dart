@@ -1,0 +1,32 @@
+{
+ "code": "004140",
+ "quarter": "2026Q3",
+ "rcept": "20261116001498",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:15:00",
+ "since": "2026-11-16",
+ "reasons": [
+  {
+   "direction": "down",
+   "text": "유류비 부담까지 겹쳐 선박 운송의 이익률이 떨어졌어요.",
+   "url": "https://www.oceanpress.co.kr/news/article.html?no=32245",
+   "media": "oceanpress",
+   "date": "2026-12-27"
+  },
+  {
+   "direction": "down",
+   "text": "쿠팡이 자체 배송을 늘리는 등의 영향으로 화물차 적자가 커졌어요.",
+   "url": "https://www.oceanpress.co.kr/news/article.html?no=32245",
+   "media": "oceanpress",
+   "date": "2026-12-27"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "울산 터미널 관계회사에서 밀린 돈을 받는지 보세요.",
+  "url": "https://www.oceanpress.co.kr/news/article.html?no=32245",
+  "media": "oceanpress",
+  "date": "2026-12-27"
+ },
+ "dropped": []
+}

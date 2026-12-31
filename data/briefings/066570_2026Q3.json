@@ -1,0 +1,46 @@
+{
+ "code": "066570",
+ "quarter": "2026Q3",
+ "rcept": "20261116000748",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:04:00",
+ "since": "2026-10-07",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "OLED 같은 프리미엄 TV가 잘 팔려 TV 사업이 흑자가 됐어요",
+   "url": "https://www.etnews.com/20261028000302",
+   "media": "전자신문",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "up",
+   "text": "차량용 인포테인먼트 사업이 커져 이익에 보탬이 됐어요",
+   "url": "https://www.etnews.com/20261028000302",
+   "media": "전자신문",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "down",
+   "text": "물류비와 마케팅 비용이 늘어 생활가전 이익이 줄었어요",
+   "url": "https://www.etnews.com/20261028000302",
+   "media": "전자신문",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "down",
+   "text": "냉난방 사업은 투자와 인건비가 늘어 이익이 줄었어요",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=64461",
+   "media": "디일렉",
+   "date": "2026-10-28"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "메모리와 LCD 패널 값 상승이 부담이 되는지 보세요",
+  "url": "https://www.thelec.kr/news/articleView.html?idxno=64461",
+  "media": "디일렉",
+  "date": "2026-10-28"
+ },
+ "dropped": []
+}

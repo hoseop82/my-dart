@@ -1,0 +1,45 @@
+{
+ "code": "003490",
+ "quarter": "2026Q3",
+ "rcept": "20261113001034",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:04:47",
+ "since": "2026-10-15",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "AI·반도체 관련 화물을 꾸준히 많이 실어 날랐어요",
+   "url": "https://www.kukinews.com/article/view/kuk202610150227",
+   "media": "쿠키뉴스",
+   "date": "2026-10-15"
+  },
+  {
+   "direction": "up",
+   "text": "원/달러 환율이 내려간 덕에 순이익이 크게 늘었어요",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=449456",
+   "media": "비즈니스포스트",
+   "date": "2026-10-15"
+  },
+  {
+   "direction": "down",
+   "text": "자회사 아시아나는 연료비 등이 늘어 영업손실을 냈어요",
+   "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500726",
+   "media": "여행신문",
+   "date": "2026-11-18"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "연료비 부담이 4분기에도 이익을 누르는지 보세요",
+  "url": "https://www.businesspost.co.kr/BP?command=article_view&num=449456",
+  "media": "비즈니스포스트",
+  "date": "2026-10-15"
+ },
+ "dropped": [
+  {
+   "text": "한국에 오거나 인천에서 환승하는 손님이 늘었어요",
+   "url": "https://www.kukinews.com/article/view/kuk202610150227",
+   "why": "원문과 겹치는 낱말이 적음"
+  }
+ ]
+}

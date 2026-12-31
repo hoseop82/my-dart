@@ -1,0 +1,46 @@
+{
+ "code": "025900",
+ "quarter": "2026Q3",
+ "rcept": "20261116001320",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:15:25",
+ "since": "2026-11-16",
+ "reasons": [
+  {
+   "direction": "down",
+   "text": "전해액 원재료값이 올랐지만 판매가격에 다 반영 못 했어요",
+   "url": "https://www.etoday.co.kr/news/view/2657453",
+   "media": "이투데이",
+   "date": "2026-12-07"
+  },
+  {
+   "direction": "down",
+   "text": "목재 사업은 수요 부진과 우드칩값 상승에 적자가 커졌어요",
+   "url": "https://www.etoday.co.kr/news/view/2657453",
+   "media": "이투데이",
+   "date": "2026-12-07"
+  },
+  {
+   "direction": "down",
+   "text": "새 미국 전해액 공장이 덜 돌아가 고정비를 감당 못 했어요",
+   "url": "https://marketin.edaily.co.kr/News/Read?newsId=03958966645683112",
+   "media": "이데일리",
+   "date": "2026-12-28"
+  },
+  {
+   "direction": "down",
+   "text": "빌린 돈의 이자 같은 금융비용이 순손실을 더 키웠어요",
+   "url": "https://marketin.edaily.co.kr/News/Read?newsId=03958966645683112",
+   "media": "이데일리",
+   "date": "2026-12-28"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "말레이시아 법인 영업 중단 뒤 손실이 줄어드는지 보세요",
+  "url": "https://marketin.edaily.co.kr/News/Read?newsId=03958966645683112",
+  "media": "이데일리",
+  "date": "2026-12-28"
+ },
+ "dropped": []
+}

@@ -1,0 +1,45 @@
+{
+ "code": "011790",
+ "quarter": "2026Q3",
+ "rcept": "20261116001826",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:04:44",
+ "since": "2026-10-28",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "AI 데이터센터용 비싼 반도체 소재 비중이 커졌어요.",
+   "url": "https://zdnet.co.kr/view/?no=20261028135913",
+   "media": "지디넷코리아",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "down",
+   "text": "말레이시아 공장이 본격 가동되며 고정비 부담이 생겼어요.",
+   "url": "https://zdnet.co.kr/view/?no=20261028135913",
+   "media": "지디넷코리아",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "down",
+   "text": "국내 생산시설을 효율화하느라 일회성 비용이 들었어요.",
+   "url": "https://zdnet.co.kr/view/?no=20261028135913",
+   "media": "지디넷코리아",
+   "date": "2026-10-28"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "말레이시아 법인이 4분기에 흑자 전환하는지 보세요.",
+  "url": "https://zdnet.co.kr/view/?no=20261028135913",
+  "media": "지디넷코리아",
+  "date": "2026-10-28"
+ },
+ "dropped": [
+  {
+   "text": "전기차 수요 회복과 ESS 성장으로 동박이 더 팔렸어요.",
+   "url": "https://www.dailian.co.kr/news/view/1707429/SKC-3%EB%B6%84%EA%B8%B0-%EC%98%81%EC%97%85%EC%86%90%EC%8B%A4-496%EC%96%B5%E2%80%9C%EB%A7%90%EB%A0%88-2026",
+   "why": "발표 전 전망 글"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "code": "005930",
+ "quarter": "2026Q3",
+ "rcept": "20261116001482",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:04:57",
+ "since": "2026-10-08",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "서버용 수요가 강해 메모리 가격이 올랐어요",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=64531",
+   "media": "디일렉",
+   "date": "2026-10-29"
+  },
+  {
+   "direction": "up",
+   "text": "AI에 쓰는 고성능 메모리 HBM4 판매를 늘렸어요",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=64531",
+   "media": "디일렉",
+   "date": "2026-10-29"
+  },
+  {
+   "direction": "down",
+   "text": "휴대폰·가전은 원가 부담이 커져 이익이 줄었어요",
+   "url": "https://zdnet.co.kr/view/?no=20261029101926",
+   "media": "지디넷코리아",
+   "date": "2026-10-29"
+  },
+  {
+   "direction": "down",
+   "text": "원·달러 환율이 급락해 외환 손실이 커졌어요",
+   "url": "https://dealsite.co.kr/articles/174784",
+   "media": "딜사이트",
+   "date": "2026-12-18"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "4분기에 D램과 낸드 판매량이 느는지 보세요",
+  "url": "https://www.thelec.kr/news/articleView.html?idxno=64531",
+  "media": "디일렉",
+  "date": "2026-10-29"
+ },
+ "dropped": []
+}

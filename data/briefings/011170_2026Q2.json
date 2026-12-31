@@ -1,0 +1,46 @@
+{
+ "code": "011170",
+ "quarter": "2026Q2",
+ "rcept": "20260814004167",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:14:02",
+ "since": "2026-08-07",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "미국 법인의 에틸렌글리콜 유럽 판매 마진이 뛰었어요.",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/08/07/0044",
+   "media": "비즈니스워치",
+   "date": "2026-08-07"
+  },
+  {
+   "direction": "up",
+   "text": "첨단소재는 제품 마진이 커지고 환율도 도왔어요.",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/08/07/0044",
+   "media": "비즈니스워치",
+   "date": "2026-08-07"
+  },
+  {
+   "direction": "up",
+   "text": "정밀화학 자회사는 국제가가 오르고 판매량이 늘었어요.",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/08/07/0044",
+   "media": "비즈니스워치",
+   "date": "2026-08-07"
+  },
+  {
+   "direction": "down",
+   "text": "나프타 값이 급락해 쌓아둔 재고에서 손실이 났어요.",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/08/07/0044",
+   "media": "비즈니스워치",
+   "date": "2026-08-07"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "고가 원료가 투입돼 역래깅이 나타나는지 보세요.",
+  "url": "https://www.inews24.com/view/1997760",
+  "media": "아이뉴스24",
+  "date": "2026-08-24"
+ },
+ "dropped": []
+}

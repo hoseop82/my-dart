@@ -1,0 +1,45 @@
+{
+ "code": "000660",
+ "quarter": "2026Q3",
+ "rcept": "20261116001715",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:03:22",
+ "since": "2026-10-28",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "D램과 낸드의 판매 가격이 크게 상승했어요",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=242495",
+   "media": "아이티데일리",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "up",
+   "text": "AI 서버에 쓰는 고성능 메모리 HBM 수요가 늘었어요",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026102809535836009",
+   "media": "뉴스웨이",
+   "date": "2026-10-28"
+  },
+  {
+   "direction": "down",
+   "text": "환율이 내려가면서 외환에서 손실이 났어요",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026102809535836009",
+   "media": "뉴스웨이",
+   "date": "2026-10-28"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "HBM4가 4분기부터 주력 제품이 되는지 보세요",
+  "url": "https://news.skhynix.co.kr/q3-2026-business-results-sh/",
+  "media": "SK하이닉스 뉴스룸",
+  "date": "2026-10-28"
+ },
+ "dropped": [
+  {
+   "text": "투자해 둔 자산의 가치가 떨어져 평가손실이 났어요",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=242495",
+   "why": "원문과 겹치는 낱말이 적음"
+  }
+ ]
+}

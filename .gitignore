@@ -1,0 +1,10 @@
+.env
+.env.*
+*.exe
+*.png
+!app/static/*.png
+*.tmp
+__pycache__/
+site/
+.claude/
+data/cache/app.log

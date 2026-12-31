@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호섭의 DART</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0a0a'/><path d='M3 12V8h2.5v4zM6.8 12V5h2.5v7zM10.6 12V3h2.5v9z' fill='%23ff4b33'/></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a0a0a">
+</head>
+<body>
+<aside>
+  <div class="logo">MY <b>DART</b></div>
+  <div class="side-head"><span>관심 기업</span><span id="count"></span></div>
+  <nav id="list" aria-label="관심 기업"></nav>
+  <div class="add">
+    <button id="addBtn" type="button">+ 기업 추가</button>
+    <div id="addBox" hidden>
+      <input id="addInput" type="text" placeholder="회사 이름이나 종목코드" autocomplete="off" aria-label="추가할 회사">
+      <div id="addList"></div>
+    </div>
+    <p id="sync"></p>
+  </div>
+  <p class="foot">자료: DART 정기보고서 (금융감독원 전자공시), 주가는 네이버 증권<br>숫자는 프로그램이 계산합니다<br>이유는 AI가 뉴스에서 찾아 출처를 답니다<br>투자 권유가 아닙니다</p>
+</aside>
+<div class="body">
+  <header>
+    <h1 id="basis">분기 실적</h1>
+    <span id="stamp" class="dim"></span>
+    <label class="dim" for="year">당기</label>
+    <span class="sel"><select id="year"></select><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="#111" stroke-width="1.8"/></svg></span>
+    <span class="dim">전기</span><b id="prevYear"></b>
+    <span id="qs" role="group" aria-label="분기"></span>
+  </header>
+  <main id="main" hidden>
+    <section class="row cards">
+      <div class="card co"><div><h2 id="coName"></h2><span id="coCode" class="dim"></span></div><a id="dartLink" class="btn" target="_blank" rel="noopener noreferrer">DART 원문</a></div>
+      <div class="card kpi" id="k-rev"></div><div class="card kpi on" id="k-op"></div><div class="card kpi" id="k-net"></div>
+    </section>
+    <section class="row two">
+      <div class="card">
+        <div class="head"><h3>지표별 분기 트렌드</h3><div id="legend"></div></div>
+        <div class="trend"><div id="trend" class="plot"></div><div id="picks" role="group" aria-label="지표 고르기"></div></div>
+      </div>
+      <div class="card">
+        <div class="head"><h3>실적 브리핑</h3><span class="sub">숫자는 DART, 이유는 뉴스</span></div>
+        <div id="brief"></div>
+      </div>
+    </section>
+    <section class="row two">
+      <div class="card">
+        <div class="head"><h3>손익계산서</h3><span class="sub">석 달치 · 4분기는 1년치에서 9월까지 누적을 뺀 값 · 항목에 마우스를 올리면 뜻이 보여요</span></div>
+        <div id="income"></div>
+      </div>
+      <div class="card">
+        <div class="head"><h3>더 팔았나, 비용을 아꼈나</h3><span class="sub" id="fallSub"></span><button id="calcBtn" class="btn" type="button">계산 과정</button></div>
+        <div id="fallText"></div><div id="fall" class="plot"></div>
+      </div>
+    </section>
+  </main>
+  <div id="empty" hidden></div>
+  <p class="foot2">자료: DART 정기보고서, 주가는 네이버 증권. 숫자는 프로그램이 계산하고, 이유는 AI가 뉴스에서 찾아 출처를 답니다. 투자 권유가 아닙니다.</p>
+</div>
+<div id="shade" hidden></div>
+<div id="drawer" role="dialog" aria-modal="true" aria-label="계산 과정" hidden></div>
+<div id="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

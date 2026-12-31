@@ -1,0 +1,46 @@
+{
+ "code": "066570",
+ "quarter": "2026Q2",
+ "rcept": "20260814001997",
+ "model": "claude-sonnet-5-6",
+ "made": "2026-12-30T12:10:09",
+ "since": "2026-07-07",
+ "reasons": [
+  {
+   "direction": "up",
+   "text": "지난해 미국에 낸 관세를 환급받아 일회성 이익이 생겼어요",
+   "url": "https://www.lge.co.kr/story/newsroom/236138",
+   "media": "LG전자 뉴스룸",
+   "date": "2026-07-30"
+  },
+  {
+   "direction": "up",
+   "text": "webOS·구독처럼 수익성 좋은 사업이 성장했어요",
+   "url": "https://www.lge.co.kr/story/newsroom/236115",
+   "media": "LG전자 뉴스룸",
+   "date": "2026-07-07"
+  },
+  {
+   "direction": "up",
+   "text": "올레드 같은 프리미엄 TV가 더 많이 팔렸어요",
+   "url": "https://www.dailian.co.kr/news/view/1672912/LG%EC%A0%84%EC%9E%90-%EC%98%81%EC%97%85%EC%9D%B5-16%EC%A1%B0-%EC%B5%9C%EB%8C%80%EC%9B%90%EA%B0%80-%EC%95%95%EB%B0%95-2026",
+   "media": "데일리안",
+   "date": "2026-07-30"
+  },
+  {
+   "direction": "down",
+   "text": "4월에 실시한 희망퇴직 비용이 이익을 깎았어요",
+   "url": "https://www.lge.co.kr/story/newsroom/236115",
+   "media": "LG전자 뉴스룸",
+   "date": "2026-07-07"
+  }
+ ],
+ "next": {
+  "direction": "none",
+  "text": "메모리 값과 물류비 부담이 이익을 줄이는지 보세요",
+  "url": "https://www.dailian.co.kr/news/view/1672912/LG%EC%A0%84%EC%9E%90-%EC%98%81%EC%97%85%EC%9D%B5-16%EC%A1%B0-%EC%B5%9C%EB%8C%80%EC%9B%90%EA%B0%80-%EC%95%95%EB%B0%95-2026",
+  "media": "데일리안",
+  "date": "2026-07-30"
+ },
+ "dropped": []
+}
